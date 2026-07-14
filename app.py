@@ -19,6 +19,19 @@ try:
     nltk.data.find('corpora/wordnet')
 except LookupError:
     nltk.download('wordnet')
+try:
+    nltk.data.find('corpora/omw-1.4')
+except LookupError:
+    nltk.download('omw-1.4')
+
+# Pre-load WordNet to avoid LazyCorpusLoader issues
+try:
+    from nltk.corpus import wordnet as wn
+    # Access WordNet to ensure it's properly loaded
+    _ = wn.synsets('test')
+except Exception:
+    # If pre-loading fails, it will be handled when lemmatizer is used
+    pass
 
 app = Flask(__name__, static_folder='assets', template_folder='templates')
 

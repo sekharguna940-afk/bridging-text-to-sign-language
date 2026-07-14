@@ -1,16 +1,16 @@
 {% extends 'base.html' %}
+{% load static %}
 
 {% block content %}
 <div class="form-style">
 	<h1>Sign Up</h1>
     <form class="site-form" action="" method="post">
-        {% with messages = get_flashed_messages() %}
-            {% if messages %}
-                {% for message in messages %}
-                    <div class="errorlist">{{ message }}</div>
-                {% endfor %}
-            {% endif %}
-        {% endwith %}
+        {% csrf_token %}
+        {% if messages %}
+            {% for message in messages %}
+                <div class="errorlist">{{ message }}</div>
+            {% endfor %}
+        {% endif %}
         <label>Username</label>
         <input type="text" name="username" required />
         <label>Password</label>

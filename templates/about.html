@@ -1,7 +1,9 @@
 {% extends 'base.html' %}
+{% load static %}
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 
 {% block content %}
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 
 <div class="about-container">
     <div class="version-badge">
@@ -35,7 +37,7 @@
             <div class="team-card">
                 <div class="member-content">
                     <div class="member-image">
-                        <img src="{{ url_for('static', filename='images/default-avatar.png') }}" alt="sasi">
+                        <img src="{% static 'images/default-avatar.png' %}" alt="sasi">
                     </div>
                     <h3>shashidhar reddy</h3>
                     <p class="role">Backend Developer</p>

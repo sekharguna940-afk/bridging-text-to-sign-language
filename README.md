@@ -1,4 +1,4 @@
-# Text-to-Sign-Language Conversion (sample)
+# Bridging Silence with Intelligent Text to Sign Language (sample)
 
 This repository contains a small demo project with both a Flask app (`app.py`) and a Django app under the `A2SL` package. The Django app contains views that render templates in `templates/` and uses small MP4 assets from the `assets/` directory for sign animations.
 

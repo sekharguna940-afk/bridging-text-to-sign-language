@@ -3,7 +3,7 @@ asgiref==3.7.2 #django hanle async requests
 click==8.1.3  # command line tools
 Django==4.2.13 # main web framework
 joblib==1.2.0  # saves and loads model
-nltk==3.7  # text and language processing
+nltk>=3.8.1  # text and language processing (3.8.1+ fixes WordNet LazyCorpusLoader bug)
 sqlparse==0.5.3  # django for sql queries
 tqdm==4.64.1   # shows progress bars
 setuptools==67.8.0  # helps install packages

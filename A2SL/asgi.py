@@ -7,3 +7,4 @@ from django.core.asgi import get_asgi_application
 os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'A2SL.settings')
 
 application = get_asgi_application()
+#Asynchronous Server Gateway Interface

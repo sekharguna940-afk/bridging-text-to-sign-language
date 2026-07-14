@@ -1,4 +1,5 @@
 {% extends 'base.html' %}
+{% load static %}
 
 {% block content %}
 <div class="animation-container">
@@ -15,7 +16,7 @@
                 <button type="button" 
                         class="mic-button" 
                         onclick="record()">
-                    <img src="{{ url_for('static', filename='mic3.png') }}" 
+                    <img src="{% static 'mic3.png' %}" 
                          alt="Microphone">
                 </button>
                 <button type="submit" 

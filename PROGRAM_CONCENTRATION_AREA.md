@@ -1,6 +1,6 @@
 # Program Concentration Area Report
 
-## Project: Text-to-Sign-Language Conversion System
+## Project: Bridging Silence with Intelligent Text to Sign Language System
 
 ---
 
@@ -258,6 +258,10 @@ This project successfully integrates **web application development**, **natural 
 - **Human-Computer Interaction**: Voice input and responsive UI design
 
 All components listed above were actively used and integrated into the final working system, demonstrating a comprehensive approach to building an assistive technology application.
+
+
+
+
 
 
 

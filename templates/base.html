@@ -1,3 +1,4 @@
+{% load static %}
 <!DOCTYPE html>
 <html>
 <head>
@@ -246,26 +247,26 @@ body
     font-weight: bold;
 }
 </style>
-<title>TEXT TO VIDEO FOR Sign Language Tool</title>
+<title>Bridging Silence with Intelligent Text to Sign Language</title>
 </head>
 <div style="background-color:#4a90e2;color:#f2f7fc;padding:10 10 1 10;border: 1px #4a90e2 groove;margin-bottom:0;">
-<h1 align=center>Text To Sign Language Tool</h1>
+<h1 align=center>Bridging Silence with Intelligent Text to Sign Language</h1>
 </div>
 <br>
 <body>
 <ul id="nav">
-  <li class="li"><a class="skewed-button" href="{{ url_for('home') }}"><span>Home</span></a></li>
-  <li class="li"><a class="skewed-button" href="{{ url_for('animation') }}"><span> Video Convertor</span></a></li>
-  {% if not current_user.is_authenticated %}
-  <li class="li"><a class="skewed-button" href="{{ url_for('signup') }}"><span>Sign Up</span></a></li>
+  <li class="li"><a class="skewed-button" href="{% url 'home' %}"><span>Home</span></a></li>
+  <li class="li"><a class="skewed-button" href="{% url 'animation' %}"><span> Video Convertor</span></a></li>
+  {% if not user.is_authenticated %}
+  <li class="li"><a class="skewed-button" href="{% url 'signup' %}"><span>Sign Up</span></a></li>
   {% endif %}
-  {% if current_user.is_authenticated %}
-  <li class="li"><a class="skewed-button" href="{{ url_for('logout') }}"><span>Log-Out</span></a></li>
+  {% if user.is_authenticated %}
+  <li class="li"><a class="skewed-button" href="{% url 'logout' %}"><span>Log-Out</span></a></li>
   {% else %}
-    <li class="li"><a class="skewed-button" href="{{ url_for('login') }}"><span>Log-in</span></a></li>
+    <li class="li"><a class="skewed-button" href="{% url 'login' %}"><span>Log-in</span></a></li>
   {% endif %}
-  <li class="li"><a class="skewed-button" href="{{ url_for('contact') }}"><span>Contact</span></a></li>
-  <li class="li"><a class="skewed-button" href="{{ url_for('about') }}"><span>About</span></a></li>
+  <li class="li"><a class="skewed-button" href="{% url 'contact' %}"><span>Contact</span></a></li>
+  <li class="li"><a class="skewed-button" href="{% url 'about' %}"><span>About</span></a></li>
 </ul>
 
 <div class="wrapper" >
